@@ -1,0 +1,32 @@
+{
+  "input_rows": 4341,
+  "rows_with_supported_concentration_units": 2709,
+  "rows_removed": 1632,
+  "supported_units": [
+    "%",
+    "g_g",
+    "g_kg",
+    "mg_g",
+    "mg_kg"
+  ],
+  "unique_dois": 155,
+  "feature_columns": [
+    "year",
+    "country",
+    "main_descriptor",
+    "secondary_descriptor",
+    "additional_descriptor",
+    "depth",
+    "exp_year",
+    "labmethod",
+    "crop",
+    "soil type",
+    "pH.soil1",
+    "average annual temperature",
+    "average annual precipitation",
+    "average elevation"
+  ],
+  "rows_above_500_g_kg_flagged_for_review": 314,
+  "target": "soc_g_kg",
+  "warning": "Review flagged extremes and unit definitions before training. This dataset measures SOC, not change in SOC over time."
+}

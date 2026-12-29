@@ -1,0 +1,117 @@
+[
+  {
+    "case_id": "ec2ea1e2",
+    "created_at": "2026-11-22T09:41:53.960910+00:00",
+    "filename": "u1.jpg",
+    "image_size": [
+      330,
+      220
+    ],
+    "task": "anatomical_plane_classification",
+    "predicted_class": "Other",
+    "confidence": 0.4741,
+    "probabilities": {
+      "Fetal abdomen": 0.0224,
+      "Fetal brain": 0.4358,
+      "Fetal femur": 0.0158,
+      "Fetal thorax": 0.0284,
+      "Maternal cervix": 0.0234,
+      "Other": 0.4741
+    },
+    "model": "MobileNetV2",
+    "timestamp": "2026-11-22T15:11:53.958898",
+    "status": "research_classification"
+  },
+  {
+    "case_id": "3c93d879",
+    "created_at": "2026-11-22T09:44:25.820908+00:00",
+    "filename": "u1.jpg",
+    "image_size": [
+      330,
+      220
+    ],
+    "task": "anatomical_plane_classification",
+    "predicted_class": "Other",
+    "confidence": 0.4741,
+    "probabilities": {
+      "Fetal abdomen": 0.0224,
+      "Fetal brain": 0.4358,
+      "Fetal femur": 0.0158,
+      "Fetal thorax": 0.0284,
+      "Maternal cervix": 0.0234,
+      "Other": 0.4741
+    },
+    "model": "MobileNetV2",
+    "timestamp": "2026-11-22T15:14:25.817513",
+    "status": "research_classification"
+  },
+  {
+    "case_id": "e34d671b",
+    "created_at": "2026-11-22T09:48:06.897372+00:00",
+    "filename": "u1.jpg",
+    "image_size": [
+      330,
+      220
+    ],
+    "task": "anatomical_plane_classification",
+    "predicted_class": "Other",
+    "confidence": 0.4741,
+    "probabilities": {
+      "Fetal abdomen": 0.0224,
+      "Fetal brain": 0.4358,
+      "Fetal femur": 0.0158,
+      "Fetal thorax": 0.0284,
+      "Maternal cervix": 0.0234,
+      "Other": 0.4741
+    },
+    "model": "MobileNetV2",
+    "timestamp": "2026-11-22T15:18:06.894307",
+    "status": "research_classification"
+  },
+  {
+    "case_id": "06479769",
+    "created_at": "2026-11-22T09:51:38.314520+00:00",
+    "filename": "u1.jpg",
+    "image_size": [
+      330,
+      220
+    ],
+    "task": "anatomical_plane_classification",
+    "predicted_class": "Other",
+    "confidence": 0.4741,
+    "probabilities": {
+      "Fetal abdomen": 0.0224,
+      "Fetal brain": 0.4358,
+      "Fetal femur": 0.0158,
+      "Fetal thorax": 0.0284,
+      "Maternal cervix": 0.0234,
+      "Other": 0.4741
+    },
+    "model": "MobileNetV2",
+    "timestamp": "2026-11-22T15:21:38.314520",
+    "status": "research_classification"
+  },
+  {
+    "case_id": "0d5e6be2",
+    "created_at": "2026-11-22T09:53:07.487261+00:00",
+    "filename": "u1.jpg",
+    "image_size": [
+      330,
+      220
+    ],
+    "task": "anatomical_plane_classification",
+    "predicted_class": "Other",
+    "confidence": 0.4741,
+    "probabilities": {
+      "Fetal abdomen": 0.0224,
+      "Fetal brain": 0.4358,
+      "Fetal femur": 0.0158,
+      "Fetal thorax": 0.0284,
+      "Maternal cervix": 0.0234,
+      "Other": 0.4741
+    },
+    "model": "MobileNetV2",
+    "timestamp": "2026-11-22T15:23:07.485256",
+    "status": "research_classification"
+  }
+]

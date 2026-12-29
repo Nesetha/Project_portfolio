@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+data/raw/*
+data/processed/*
+models/*.pth
+models/*.pt
+evaluation_results/*
+!.gitkeep
+.env
